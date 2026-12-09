@@ -181,6 +181,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 | 92 | [Vectary](https://www.vectary.com) | Free in-browser 3D & AR design |
 | 93 | [Free3D](https://free3d.com) | Thousands of free downloadable 3D models |
 | 94 | [Pixexid 3D / Threedee](https://threedee.icons8.com) | Free 3D illustrations by Icons8 |
+| 94b | [Mint Free 3D Models](https://mint.gg/free-3d-models) | 8,500+ free CC0 1.0 GLB 3D models across 38 categories, no signup |
 
 ### Patterns, Textures & Backgrounds
 
