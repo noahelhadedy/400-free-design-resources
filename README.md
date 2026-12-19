@@ -7,7 +7,7 @@
 
 A curated list of 400+ free design resources — fonts, icons, illustrations, mockups, UI kits, color tools, stock media, and more — grouped so you can find what you need fast.
 
-**Total:** 445 resources across 30 categories in 7 groups.
+**Total:** 446 resources across 30 categories in 7 groups.
 
 The full list is also available as [`free-design-resources-notion.csv`](free-design-resources-notion.csv) for importing into Notion or any spreadsheet tool.
 
@@ -34,7 +34,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 
 **Color & Typography**
 
-- [Color Tools](#color-tools) — 22
+- [Color Tools](#color-tools) — 23
 - [Gradients](#gradients) — 13
 - [Typography Tools](#typography-tools) — 14
 
@@ -344,6 +344,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 | 211 | [Brandcolors](https://brandcolors.net) | Official colors of popular brands |
 | 212 | [Material Palette](https://www.materialpalette.com) | Generate Material color schemes |
 | 213 | [Palettte App](https://palettte.app) | Edit & refine color systems |
+| 446 | [Color Temperature Kelvin Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin/) | Blackbody colors from 1000K to 15000K as hex and linear RGB |
 
 ### Gradients
 
