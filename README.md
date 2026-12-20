@@ -381,6 +381,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 | 238 | [Fluid Type Scale](https://www.fluid-type-scale.com) | Generate clamp()-based fluid type |
 | 239 | [Typetester](https://www.typetester.org) | Compare fonts side by side |
 | 240 | [Beautiful Web Type](https://beautifulwebtype.com) | Showcase of the best Google Fonts |
+| 241 | [Free Bubble Letters](https://freebubbleletters.org) | Free browser-based bubble letter generator and printable coloring sheets |
 
 ## UI & Components
 
