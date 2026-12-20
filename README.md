@@ -541,6 +541,8 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 | 354 | [ShortPixel](https://shortpixel.com) | Smart image & PDF compression |
 | 355 | [Vectorizer (SVG)](https://www.vectorizer.io) | Trace bitmaps into vector SVG |
 
+| 446 | [PixelArtHive](https://pixelarthive.com) | Convert images to pixel art and upscale sprites in the browser |
+
 ### Accessibility
 
 | # | Resource | Description |
