@@ -7,7 +7,7 @@
 
 A curated list of 400+ free design resources — fonts, icons, illustrations, mockups, UI kits, color tools, stock media, and more — grouped so you can find what you need fast.
 
-**Total:** 445 resources across 30 categories in 7 groups.
+**Total:** 446 resources across 30 categories in 7 groups.
 
 The full list is also available as [`free-design-resources-notion.csv`](free-design-resources-notion.csv) for importing into Notion or any spreadsheet tool.
 
@@ -49,7 +49,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 - [Design & Prototyping Tools](#design--prototyping-tools) — 16
 - [Wireframing](#wireframing) — 6
 - [AI Design Tools](#ai-design-tools) — 18
-- [Logo & Branding](#logo--branding) — 9
+- [Logo & Branding](#logo--branding) — 10
 - [Image Optimization](#image-optimization) — 10
 - [Accessibility](#accessibility) — 12
 - [Browser Extensions](#browser-extensions) — 8
@@ -525,6 +525,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 | 343 | [Looka (free preview)](https://looka.com) | AI logo generator |
 | 344 | [Namelix](https://namelix.com) | AI business name + logo generator |
 | 345 | [Logo.com](https://logo.com) | Free logo maker & brand kit |
+| 346 | [Logo Maker by Z-AX](https://z-ax.com/logomaker/) | Free Android logo maker with templates, layers & PNG export |
 
 ### Image Optimization
 
