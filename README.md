@@ -525,7 +525,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 | 343 | [Looka (free preview)](https://looka.com) | AI logo generator |
 | 344 | [Namelix](https://namelix.com) | AI business name + logo generator |
 | 345 | [Logo.com](https://logo.com) | Free logo maker & brand kit |
-| 346 | [Logo Maker by Z-AX](https://z-ax.com/logomaker/) | Android logo editor with templates & layers, free to design (PNG export is paid) |
+| 346 | [Logo Maker by Z-AX](https://z-ax.com/logomaker/) | Android logo editor with templates & layers, PNG export after a video ad or paid |
 
 ### Image Optimization
 
