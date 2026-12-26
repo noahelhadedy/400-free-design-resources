@@ -300,6 +300,7 @@ The full list is also available as [`free-design-resources-notion.csv`](free-des
 | 179 | [Bensound](https://www.bensound.com) | Royalty-free music for projects |
 | 180 | [Incompetech](https://incompetech.com) | Kevin MacLeod's royalty-free music |
 | 181 | [99Sounds](https://99sounds.org) | Free professional sound effect packs |
+| 446 | [Chroma Audio Free VST Plugins](https://haidood.github.io/chroma-release/free-vst-plugins/) | Five free Windows VST3/VST2 and macOS AU/VST3 audio plugins, no signup |
 
 ### Lottie & Animations
 
